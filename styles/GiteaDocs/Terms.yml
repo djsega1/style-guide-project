@@ -1,0 +1,11 @@
+extends: substitution
+message: "Используйте '%s' вместо '%s' (см. глоссарий)."
+level: error
+ignorecase: false
+swap:
+  репа: репозиторий
+  мерж: слияние
+  пулл-реквест: pull request
+  Гитея: Gitea
+  гитея: Gitea
+  юзер: пользователь

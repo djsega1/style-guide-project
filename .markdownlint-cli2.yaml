@@ -1,0 +1,17 @@
+config:
+  default: true
+  MD013: false          # длина строки не ограничивается: русский текст переносится редактором
+  MD033: false          # разрешён inline-HTML (например, <kbd>)
+  MD024:
+    siblings_only: true # одинаковые заголовки допустимы в разных разделах
+  MD046:
+    style: fenced       # только огороженные блоки кода
+  MD004:
+    style: dash         # маркер списка — дефис
+  MD003:
+    style: atx          # заголовки через #
+globs:
+  - "docs/**/*.md"
+  - "*.md"
+ignores:
+  - "site/**"
